@@ -1,0 +1,11 @@
+Method,Source,AUC,F1,Kappa,ODIR score (est.),Note,Ours
+Shallow CNN,misc. baseline (as tabulated in DKCNet paper),80.5,85.0,,,protocol unspecified,False
+EfficientNet (single-eye),misc. baseline,73.0,88.0,,,protocol unspecified,False
+Two-input VGG-16,Gour & Khanna 2021,84.93,85.57,,,protocol unspecified,False
+Inception-v4,misc. baseline,88.0,85.93,,,protocol unspecified,False
+GCN,graph conv. baseline,78.16,89.66,,,protocol unspecified,False
+ResNet-50,misc. baseline,90.3,88.6,,,protocol unspecified,False
+ResNet-101,misc. baseline,93.0,91.3,,,protocol unspecified,False
+EfficientNet + ML-Decoder,"2024, Neural Comput & Applic",94.0,92.48,68.96,85.15,"3-fold CV, split unspecified",False
+DKCNet (InceptionResNet),arXiv:2207.07918,96.08,94.28,81.0,90.45,protocol unspecified; highest self-reported score found,False
+BiCA-XNet + ASL + CEAS (proposed),this paper,88.23,55.59,46.12,63.31,"patient-level split, leakage-audited (Fig. 5/11)",True

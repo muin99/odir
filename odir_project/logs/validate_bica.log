@@ -1,0 +1,5 @@
+[validate_bica] device=mps model=bicaxnet loss=asl ceas_lambda=0.1 split=split_patient
+  epoch 001/3 train_loss=0.1049 ceas=0.00006 val_odir_score=0.5607 val_macroF1=0.4120 val_auc=0.8641 [139s]
+  epoch 002/3 train_loss=0.0962 ceas=0.00011 val_odir_score=0.5973 val_macroF1=0.4631 val_auc=0.8839 [267s]
+  epoch 003/3 train_loss=0.0900 ceas=0.00014 val_odir_score=0.6178 val_macroF1=0.5269 val_auc=0.8959 [400s]
+[validate_bica] DONE. best_epoch=3 test_odir_score=0.5941 test_macroF1(0.5)=0.5022 test_macroF1(tuned)=0.5275

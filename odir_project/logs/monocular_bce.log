@@ -1,0 +1,21 @@
+[monocular_bce] device=mps model=monocular loss=bce ceas_lambda=0.0 split=split_patient
+  epoch 001/18 train_loss=0.3326 ceas=0.00000 val_odir_score=0.4756 val_macroF1=0.2634 val_auc=0.8551 [133s]
+  epoch 002/18 train_loss=0.2956 ceas=0.00000 val_odir_score=0.5473 val_macroF1=0.4272 val_auc=0.8679 [263s]
+  epoch 003/18 train_loss=0.2863 ceas=0.00000 val_odir_score=0.5272 val_macroF1=0.4009 val_auc=0.8830 [392s]
+  epoch 004/18 train_loss=0.2719 ceas=0.00000 val_odir_score=0.5504 val_macroF1=0.3802 val_auc=0.8684 [518s]
+  epoch 005/18 train_loss=0.2661 ceas=0.00000 val_odir_score=0.5354 val_macroF1=0.4229 val_auc=0.8732 [604s]
+  epoch 006/18 train_loss=0.2556 ceas=0.00000 val_odir_score=0.5811 val_macroF1=0.4363 val_auc=0.8851 [689s]
+  epoch 007/18 train_loss=0.2463 ceas=0.00000 val_odir_score=0.5900 val_macroF1=0.4383 val_auc=0.8788 [777s]
+  epoch 008/18 train_loss=0.2325 ceas=0.00000 val_odir_score=0.5857 val_macroF1=0.4792 val_auc=0.8850 [862s]
+  epoch 009/18 train_loss=0.2167 ceas=0.00000 val_odir_score=0.5909 val_macroF1=0.4923 val_auc=0.8744 [947s]
+  epoch 010/18 train_loss=0.2030 ceas=0.00000 val_odir_score=0.6010 val_macroF1=0.4617 val_auc=0.8843 [1033s]
+  epoch 011/18 train_loss=0.1882 ceas=0.00000 val_odir_score=0.6030 val_macroF1=0.4916 val_auc=0.8748 [1119s]
+  epoch 012/18 train_loss=0.1658 ceas=0.00000 val_odir_score=0.6119 val_macroF1=0.5042 val_auc=0.8742 [1204s]
+  epoch 013/18 train_loss=0.1469 ceas=0.00000 val_odir_score=0.6236 val_macroF1=0.4983 val_auc=0.8755 [1289s]
+  epoch 014/18 train_loss=0.1261 ceas=0.00000 val_odir_score=0.6157 val_macroF1=0.5007 val_auc=0.8749 [1373s]
+  epoch 015/18 train_loss=0.1125 ceas=0.00000 val_odir_score=0.6154 val_macroF1=0.5106 val_auc=0.8671 [1458s]
+  epoch 016/18 train_loss=0.1000 ceas=0.00000 val_odir_score=0.6127 val_macroF1=0.5272 val_auc=0.8680 [1543s]
+  epoch 017/18 train_loss=0.0943 ceas=0.00000 val_odir_score=0.6194 val_macroF1=0.5094 val_auc=0.8696 [1627s]
+  epoch 018/18 train_loss=0.0908 ceas=0.00000 val_odir_score=0.6199 val_macroF1=0.5166 val_auc=0.8682 [1712s]
+  early stopping at epoch 18 (best=13)
+[monocular_bce] DONE. best_epoch=13 test_odir_score=0.5864 test_macroF1(0.5)=0.4760 test_macroF1(tuned)=0.5115

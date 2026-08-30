@@ -1,0 +1,178 @@
+=== starting monocular_bce ===
+[monocular_bce] device=mps model=monocular loss=bce ceas_lambda=0.0 split=split_patient
+  epoch 001/18 train_loss=0.3326 ceas=0.00000 val_odir_score=0.4756 val_macroF1=0.2634 val_auc=0.8551 [133s]
+  epoch 002/18 train_loss=0.2956 ceas=0.00000 val_odir_score=0.5473 val_macroF1=0.4272 val_auc=0.8679 [263s]
+  epoch 003/18 train_loss=0.2863 ceas=0.00000 val_odir_score=0.5272 val_macroF1=0.4009 val_auc=0.8830 [392s]
+  epoch 004/18 train_loss=0.2719 ceas=0.00000 val_odir_score=0.5504 val_macroF1=0.3802 val_auc=0.8684 [518s]
+  epoch 005/18 train_loss=0.2661 ceas=0.00000 val_odir_score=0.5354 val_macroF1=0.4229 val_auc=0.8732 [604s]
+  epoch 006/18 train_loss=0.2556 ceas=0.00000 val_odir_score=0.5811 val_macroF1=0.4363 val_auc=0.8851 [689s]
+  epoch 007/18 train_loss=0.2463 ceas=0.00000 val_odir_score=0.5900 val_macroF1=0.4383 val_auc=0.8788 [777s]
+  epoch 008/18 train_loss=0.2325 ceas=0.00000 val_odir_score=0.5857 val_macroF1=0.4792 val_auc=0.8850 [862s]
+  epoch 009/18 train_loss=0.2167 ceas=0.00000 val_odir_score=0.5909 val_macroF1=0.4923 val_auc=0.8744 [947s]
+  epoch 010/18 train_loss=0.2030 ceas=0.00000 val_odir_score=0.6010 val_macroF1=0.4617 val_auc=0.8843 [1033s]
+  epoch 011/18 train_loss=0.1882 ceas=0.00000 val_odir_score=0.6030 val_macroF1=0.4916 val_auc=0.8748 [1119s]
+  epoch 012/18 train_loss=0.1658 ceas=0.00000 val_odir_score=0.6119 val_macroF1=0.5042 val_auc=0.8742 [1204s]
+  epoch 013/18 train_loss=0.1469 ceas=0.00000 val_odir_score=0.6236 val_macroF1=0.4983 val_auc=0.8755 [1289s]
+  epoch 014/18 train_loss=0.1261 ceas=0.00000 val_odir_score=0.6157 val_macroF1=0.5007 val_auc=0.8749 [1373s]
+  epoch 015/18 train_loss=0.1125 ceas=0.00000 val_odir_score=0.6154 val_macroF1=0.5106 val_auc=0.8671 [1458s]
+  epoch 016/18 train_loss=0.1000 ceas=0.00000 val_odir_score=0.6127 val_macroF1=0.5272 val_auc=0.8680 [1543s]
+  epoch 017/18 train_loss=0.0943 ceas=0.00000 val_odir_score=0.6194 val_macroF1=0.5094 val_auc=0.8696 [1627s]
+  epoch 018/18 train_loss=0.0908 ceas=0.00000 val_odir_score=0.6199 val_macroF1=0.5166 val_auc=0.8682 [1712s]
+  early stopping at epoch 18 (best=13)
+[monocular_bce] DONE. best_epoch=13 test_odir_score=0.5864 test_macroF1(0.5)=0.4760 test_macroF1(tuned)=0.5115
+=== finished monocular_bce ===
+=== starting bilateral_concat_bce ===
+[bilateral_concat_bce] device=mps model=bilateral_concat loss=bce ceas_lambda=0.0 split=split_patient
+  epoch 001/18 train_loss=0.3376 ceas=0.00000 val_odir_score=0.5160 val_macroF1=0.2875 val_auc=0.8772 [83s]
+  epoch 002/18 train_loss=0.2981 ceas=0.00000 val_odir_score=0.5263 val_macroF1=0.3668 val_auc=0.8878 [166s]
+  epoch 003/18 train_loss=0.2786 ceas=0.00000 val_odir_score=0.5548 val_macroF1=0.3808 val_auc=0.8900 [249s]
+  epoch 004/18 train_loss=0.2651 ceas=0.00000 val_odir_score=0.5931 val_macroF1=0.3918 val_auc=0.9013 [332s]
+  epoch 005/18 train_loss=0.2518 ceas=0.00000 val_odir_score=0.6238 val_macroF1=0.4739 val_auc=0.8963 [415s]
+  epoch 006/18 train_loss=0.2440 ceas=0.00000 val_odir_score=0.6165 val_macroF1=0.4843 val_auc=0.8970 [498s]
+  epoch 007/18 train_loss=0.2312 ceas=0.00000 val_odir_score=0.6186 val_macroF1=0.4827 val_auc=0.9137 [582s]
+  epoch 008/18 train_loss=0.2127 ceas=0.00000 val_odir_score=0.6501 val_macroF1=0.5047 val_auc=0.9103 [665s]
+  epoch 009/18 train_loss=0.1999 ceas=0.00000 val_odir_score=0.6334 val_macroF1=0.5221 val_auc=0.9037 [748s]
+  epoch 010/18 train_loss=0.1797 ceas=0.00000 val_odir_score=0.6614 val_macroF1=0.5333 val_auc=0.9110 [831s]
+  epoch 011/18 train_loss=0.1645 ceas=0.00000 val_odir_score=0.6265 val_macroF1=0.5045 val_auc=0.8988 [914s]
+  epoch 012/18 train_loss=0.1419 ceas=0.00000 val_odir_score=0.6626 val_macroF1=0.5458 val_auc=0.9109 [997s]
+  epoch 013/18 train_loss=0.1259 ceas=0.00000 val_odir_score=0.6657 val_macroF1=0.5407 val_auc=0.9144 [1081s]
+  epoch 014/18 train_loss=0.1025 ceas=0.00000 val_odir_score=0.6659 val_macroF1=0.5505 val_auc=0.9106 [1164s]
+  epoch 015/18 train_loss=0.0850 ceas=0.00000 val_odir_score=0.6630 val_macroF1=0.5348 val_auc=0.9125 [1248s]
+  epoch 016/18 train_loss=0.0823 ceas=0.00000 val_odir_score=0.6678 val_macroF1=0.5745 val_auc=0.9134 [1330s]
+  epoch 017/18 train_loss=0.0746 ceas=0.00000 val_odir_score=0.6623 val_macroF1=0.5471 val_auc=0.9108 [1414s]
+  epoch 018/18 train_loss=0.0715 ceas=0.00000 val_odir_score=0.6688 val_macroF1=0.5628 val_auc=0.9089 [1497s]
+[bilateral_concat_bce] DONE. best_epoch=18 test_odir_score=0.6358 test_macroF1(0.5)=0.5741 test_macroF1(tuned)=0.5726
+=== finished bilateral_concat_bce ===
+=== starting bicaxnet_bce ===
+[bicaxnet_bce] device=mps model=bicaxnet loss=bce ceas_lambda=0.0 split=split_patient
+  epoch 001/18 train_loss=0.3394 ceas=0.00000 val_odir_score=0.4706 val_macroF1=0.2642 val_auc=0.8625 [84s]
+  epoch 002/18 train_loss=0.3007 ceas=0.00000 val_odir_score=0.5210 val_macroF1=0.3307 val_auc=0.8760 [168s]
+  epoch 003/18 train_loss=0.2872 ceas=0.00000 val_odir_score=0.5323 val_macroF1=0.3858 val_auc=0.8848 [251s]
+  epoch 004/18 train_loss=0.2653 ceas=0.00000 val_odir_score=0.5992 val_macroF1=0.4964 val_auc=0.8951 [336s]
+  epoch 005/18 train_loss=0.2598 ceas=0.00000 val_odir_score=0.6024 val_macroF1=0.4434 val_auc=0.8956 [419s]
+  epoch 006/18 train_loss=0.2442 ceas=0.00000 val_odir_score=0.5800 val_macroF1=0.4499 val_auc=0.8959 [503s]
+  epoch 007/18 train_loss=0.2353 ceas=0.00000 val_odir_score=0.5827 val_macroF1=0.4831 val_auc=0.8984 [587s]
+  epoch 008/18 train_loss=0.2204 ceas=0.00000 val_odir_score=0.6384 val_macroF1=0.4859 val_auc=0.9041 [672s]
+  epoch 009/18 train_loss=0.2074 ceas=0.00000 val_odir_score=0.6038 val_macroF1=0.4761 val_auc=0.8959 [756s]
+  epoch 010/18 train_loss=0.1892 ceas=0.00000 val_odir_score=0.5954 val_macroF1=0.4791 val_auc=0.8891 [840s]
+  epoch 011/18 train_loss=0.1662 ceas=0.00000 val_odir_score=0.6389 val_macroF1=0.5414 val_auc=0.8957 [924s]
+  epoch 012/18 train_loss=0.1489 ceas=0.00000 val_odir_score=0.6363 val_macroF1=0.4823 val_auc=0.8982 [1009s]
+  epoch 013/18 train_loss=0.1269 ceas=0.00000 val_odir_score=0.6524 val_macroF1=0.5463 val_auc=0.9002 [1093s]
+  epoch 014/18 train_loss=0.1096 ceas=0.00000 val_odir_score=0.6565 val_macroF1=0.5200 val_auc=0.9014 [1177s]
+  epoch 015/18 train_loss=0.0946 ceas=0.00000 val_odir_score=0.6475 val_macroF1=0.5289 val_auc=0.8968 [1261s]
+  epoch 016/18 train_loss=0.0881 ceas=0.00000 val_odir_score=0.6429 val_macroF1=0.5212 val_auc=0.8955 [1346s]
+  epoch 017/18 train_loss=0.0772 ceas=0.00000 val_odir_score=0.6461 val_macroF1=0.5193 val_auc=0.8947 [1430s]
+  epoch 018/18 train_loss=0.0733 ceas=0.00000 val_odir_score=0.6451 val_macroF1=0.5202 val_auc=0.8950 [1515s]
+[bicaxnet_bce] DONE. best_epoch=14 test_odir_score=0.6438 test_macroF1(0.5)=0.5359 test_macroF1(tuned)=0.5677
+=== finished bicaxnet_bce ===
+=== starting bicaxnet_focal ===
+[bicaxnet_focal] device=mps model=bicaxnet loss=focal ceas_lambda=0.0 split=split_patient
+  epoch 001/18 train_loss=0.0363 ceas=0.00000 val_odir_score=0.3682 val_macroF1=0.2382 val_auc=0.8470 [84s]
+  epoch 002/18 train_loss=0.0307 ceas=0.00000 val_odir_score=0.4315 val_macroF1=0.2461 val_auc=0.8744 [168s]
+  epoch 003/18 train_loss=0.0291 ceas=0.00000 val_odir_score=0.3916 val_macroF1=0.2303 val_auc=0.8870 [252s]
+  epoch 004/18 train_loss=0.0274 ceas=0.00000 val_odir_score=0.4358 val_macroF1=0.2759 val_auc=0.8917 [336s]
+  epoch 005/18 train_loss=0.0266 ceas=0.00000 val_odir_score=0.4196 val_macroF1=0.2649 val_auc=0.8942 [421s]
+  epoch 006/18 train_loss=0.0251 ceas=0.00000 val_odir_score=0.4638 val_macroF1=0.3205 val_auc=0.8974 [508s]
+  epoch 007/18 train_loss=0.0239 ceas=0.00000 val_odir_score=0.4877 val_macroF1=0.3514 val_auc=0.9037 [594s]
+  epoch 008/18 train_loss=0.0221 ceas=0.00000 val_odir_score=0.5567 val_macroF1=0.4267 val_auc=0.9068 [681s]
+  epoch 009/18 train_loss=0.0210 ceas=0.00000 val_odir_score=0.4881 val_macroF1=0.3711 val_auc=0.8852 [768s]
+  epoch 010/18 train_loss=0.0191 ceas=0.00000 val_odir_score=0.5348 val_macroF1=0.3795 val_auc=0.8932 [856s]
+  epoch 011/18 train_loss=0.0169 ceas=0.00000 val_odir_score=0.5754 val_macroF1=0.4682 val_auc=0.8917 [942s]
+  epoch 012/18 train_loss=0.0148 ceas=0.00000 val_odir_score=0.5910 val_macroF1=0.4540 val_auc=0.8942 [1029s]
+  epoch 013/18 train_loss=0.0128 ceas=0.00000 val_odir_score=0.6137 val_macroF1=0.4810 val_auc=0.9020 [1115s]
+  epoch 014/18 train_loss=0.0103 ceas=0.00000 val_odir_score=0.6183 val_macroF1=0.4973 val_auc=0.8969 [1202s]
+  epoch 015/18 train_loss=0.0087 ceas=0.00000 val_odir_score=0.6022 val_macroF1=0.4811 val_auc=0.8927 [1290s]
+  epoch 016/18 train_loss=0.0078 ceas=0.00000 val_odir_score=0.6147 val_macroF1=0.4981 val_auc=0.8926 [1451s]
+  epoch 017/18 train_loss=0.0068 ceas=0.00000 val_odir_score=0.6071 val_macroF1=0.4969 val_auc=0.8912 [1550s]
+  epoch 018/18 train_loss=0.0067 ceas=0.00000 val_odir_score=0.6068 val_macroF1=0.4947 val_auc=0.8910 [1667s]
+[bicaxnet_focal] DONE. best_epoch=14 test_odir_score=0.6050 test_macroF1(0.5)=0.4851 test_macroF1(tuned)=0.5588
+=== finished bicaxnet_focal ===
+=== starting bicaxnet_cbfocal ===
+[bicaxnet_cbfocal] device=mps model=bicaxnet loss=cb_focal ceas_lambda=0.0 split=split_patient
+  epoch 001/18 train_loss=0.0666 ceas=0.00000 val_odir_score=0.3697 val_macroF1=0.2459 val_auc=0.7835 [91s]
+  epoch 002/18 train_loss=0.0547 ceas=0.00000 val_odir_score=0.4062 val_macroF1=0.2779 val_auc=0.8740 [185s]
+  epoch 003/18 train_loss=0.0525 ceas=0.00000 val_odir_score=0.3909 val_macroF1=0.2914 val_auc=0.8641 [339s]
+  epoch 004/18 train_loss=0.0471 ceas=0.00000 val_odir_score=0.4272 val_macroF1=0.3466 val_auc=0.8702 [479s]
+  epoch 005/18 train_loss=0.0455 ceas=0.00000 val_odir_score=0.4269 val_macroF1=0.3974 val_auc=0.8661 [622s]
+  epoch 006/18 train_loss=0.0431 ceas=0.00000 val_odir_score=0.4009 val_macroF1=0.3185 val_auc=0.8552 [798s]
+  epoch 007/18 train_loss=0.0399 ceas=0.00000 val_odir_score=0.4275 val_macroF1=0.3197 val_auc=0.8803 [934s]
+  epoch 008/18 train_loss=0.0371 ceas=0.00000 val_odir_score=0.4763 val_macroF1=0.3965 val_auc=0.8894 [1093s]
+  epoch 009/18 train_loss=0.0359 ceas=0.00000 val_odir_score=0.4468 val_macroF1=0.3428 val_auc=0.8902 [1238s]
+  epoch 010/18 train_loss=0.0333 ceas=0.00000 val_odir_score=0.4618 val_macroF1=0.3677 val_auc=0.8837 [1373s]
+  epoch 011/18 train_loss=0.0302 ceas=0.00000 val_odir_score=0.4927 val_macroF1=0.3830 val_auc=0.8803 [1507s]
+  epoch 012/18 train_loss=0.0272 ceas=0.00000 val_odir_score=0.5370 val_macroF1=0.4165 val_auc=0.8999 [1675s]
+  epoch 013/18 train_loss=0.0239 ceas=0.00000 val_odir_score=0.5381 val_macroF1=0.4320 val_auc=0.8953 [1849s]
+  epoch 014/18 train_loss=0.0211 ceas=0.00000 val_odir_score=0.5483 val_macroF1=0.4484 val_auc=0.8918 [2015s]
+  epoch 015/18 train_loss=0.0194 ceas=0.00000 val_odir_score=0.5408 val_macroF1=0.4566 val_auc=0.8919 [2179s]
+  epoch 016/18 train_loss=0.0176 ceas=0.00000 val_odir_score=0.5671 val_macroF1=0.4760 val_auc=0.8926 [2318s]
+  epoch 017/18 train_loss=0.0162 ceas=0.00000 val_odir_score=0.5722 val_macroF1=0.4567 val_auc=0.8928 [2452s]
+  epoch 018/18 train_loss=0.0157 ceas=0.00000 val_odir_score=0.5685 val_macroF1=0.4616 val_auc=0.8920 [2581s]
+[bicaxnet_cbfocal] DONE. best_epoch=17 test_odir_score=0.5609 test_macroF1(0.5)=0.4724 test_macroF1(tuned)=0.5871
+=== finished bicaxnet_cbfocal ===
+=== starting bicaxnet_asl ===
+[bicaxnet_asl] device=mps model=bicaxnet loss=asl ceas_lambda=0.0 split=split_patient
+  epoch 001/18 train_loss=0.1048 ceas=0.00000 val_odir_score=0.5615 val_macroF1=0.4227 val_auc=0.8535 [155s]
+  epoch 002/18 train_loss=0.0980 ceas=0.00000 val_odir_score=0.5962 val_macroF1=0.4726 val_auc=0.8740 [303s]
+  epoch 003/18 train_loss=0.0957 ceas=0.00000 val_odir_score=0.5790 val_macroF1=0.4748 val_auc=0.8799 [441s]
+  epoch 004/18 train_loss=0.0922 ceas=0.00000 val_odir_score=0.6051 val_macroF1=0.4698 val_auc=0.8881 [580s]
+  epoch 005/18 train_loss=0.0894 ceas=0.00000 val_odir_score=0.6253 val_macroF1=0.5110 val_auc=0.8987 [727s]
+  epoch 006/18 train_loss=0.0870 ceas=0.00000 val_odir_score=0.6328 val_macroF1=0.5318 val_auc=0.8995 [866s]
+  epoch 007/18 train_loss=0.0829 ceas=0.00000 val_odir_score=0.6239 val_macroF1=0.5324 val_auc=0.9028 [1005s]
+  epoch 008/18 train_loss=0.0789 ceas=0.00000 val_odir_score=0.6552 val_macroF1=0.5401 val_auc=0.9023 [1154s]
+  epoch 009/18 train_loss=0.0766 ceas=0.00000 val_odir_score=0.6260 val_macroF1=0.5148 val_auc=0.8882 [1295s]
+  epoch 010/18 train_loss=0.0708 ceas=0.00000 val_odir_score=0.6421 val_macroF1=0.5691 val_auc=0.8941 [1433s]
+  epoch 011/18 train_loss=0.0656 ceas=0.00000 val_odir_score=0.6388 val_macroF1=0.5172 val_auc=0.8960 [1570s]
+  epoch 012/18 train_loss=0.0614 ceas=0.00000 val_odir_score=0.6629 val_macroF1=0.5488 val_auc=0.8978 [1718s]
+  epoch 013/18 train_loss=0.0555 ceas=0.00000 val_odir_score=0.6613 val_macroF1=0.5599 val_auc=0.9028 [1862s]
+  epoch 014/18 train_loss=0.0477 ceas=0.00000 val_odir_score=0.6397 val_macroF1=0.5482 val_auc=0.8947 [2012s]
+  epoch 015/18 train_loss=0.0420 ceas=0.00000 val_odir_score=0.6541 val_macroF1=0.5775 val_auc=0.8962 [2170s]
+  epoch 016/18 train_loss=0.0388 ceas=0.00000 val_odir_score=0.6515 val_macroF1=0.5592 val_auc=0.8923 [2326s]
+  epoch 017/18 train_loss=0.0355 ceas=0.00000 val_odir_score=0.6466 val_macroF1=0.5475 val_auc=0.8929 [2479s]
+  early stopping at epoch 17 (best=12)
+[bicaxnet_asl] DONE. best_epoch=12 test_odir_score=0.6301 test_macroF1(0.5)=0.5302 test_macroF1(tuned)=0.5611
+=== finished bicaxnet_asl ===
+=== starting bicaxnet_asl_ceas ===
+[bicaxnet_asl_ceas] device=mps model=bicaxnet loss=asl ceas_lambda=1.0 split=split_patient
+  epoch 001/18 train_loss=0.1050 ceas=0.00284 val_odir_score=0.5539 val_macroF1=0.4061 val_auc=0.8590 [138s]
+  epoch 002/18 train_loss=0.0983 ceas=0.00019 val_odir_score=0.5753 val_macroF1=0.4433 val_auc=0.8726 [284s]
+  epoch 003/18 train_loss=0.0959 ceas=0.00011 val_odir_score=0.5986 val_macroF1=0.5156 val_auc=0.8875 [413s]
+  epoch 004/18 train_loss=0.0918 ceas=0.00008 val_odir_score=0.6196 val_macroF1=0.4902 val_auc=0.8983 [537s]
+  epoch 005/18 train_loss=0.0907 ceas=0.00006 val_odir_score=0.6164 val_macroF1=0.5037 val_auc=0.8859 [664s]
+  epoch 006/18 train_loss=0.0869 ceas=0.00005 val_odir_score=0.6253 val_macroF1=0.5459 val_auc=0.8983 [788s]
+  epoch 007/18 train_loss=0.0848 ceas=0.00005 val_odir_score=0.6315 val_macroF1=0.5404 val_auc=0.9119 [930s]
+  epoch 008/18 train_loss=0.0790 ceas=0.00004 val_odir_score=0.6569 val_macroF1=0.5750 val_auc=0.9103 [3003s]
+  epoch 009/18 train_loss=0.0778 ceas=0.00004 val_odir_score=0.6080 val_macroF1=0.5027 val_auc=0.8864 [5881s]
+  epoch 010/18 train_loss=0.0728 ceas=0.00004 val_odir_score=0.6394 val_macroF1=0.5594 val_auc=0.8932 [6014s]
+  epoch 011/18 train_loss=0.0672 ceas=0.00004 val_odir_score=0.6527 val_macroF1=0.5691 val_auc=0.8965 [6149s]
+  epoch 012/18 train_loss=0.0622 ceas=0.00004 val_odir_score=0.6657 val_macroF1=0.5535 val_auc=0.9007 [6279s]
+  epoch 013/18 train_loss=0.0576 ceas=0.00005 val_odir_score=0.6627 val_macroF1=0.5792 val_auc=0.9037 [6416s]
+  epoch 014/18 train_loss=0.0495 ceas=0.00005 val_odir_score=0.6696 val_macroF1=0.5762 val_auc=0.9060 [6546s]
+  epoch 015/18 train_loss=0.0440 ceas=0.00006 val_odir_score=0.6600 val_macroF1=0.5829 val_auc=0.9001 [6681s]
+  epoch 016/18 train_loss=0.0404 ceas=0.00006 val_odir_score=0.6725 val_macroF1=0.5790 val_auc=0.9015 [6813s]
+  epoch 017/18 train_loss=0.0376 ceas=0.00006 val_odir_score=0.6666 val_macroF1=0.5738 val_auc=0.9005 [6943s]
+  epoch 018/18 train_loss=0.0352 ceas=0.00006 val_odir_score=0.6624 val_macroF1=0.5689 val_auc=0.9006 [7033s]
+[bicaxnet_asl_ceas] DONE. best_epoch=16 test_odir_score=0.6331 test_macroF1(0.5)=0.5504 test_macroF1(tuned)=0.5214
+=== finished bicaxnet_asl_ceas ===
+=== starting monocular_bce_leaky ===
+[monocular_bce_leaky] device=mps model=monocular loss=bce ceas_lambda=0.0 split=split_leaky
+  epoch 001/18 train_loss=0.3304 ceas=0.00000 val_odir_score=0.4986 val_macroF1=0.2904 val_auc=0.8469 [87s]
+  epoch 002/18 train_loss=0.2992 ceas=0.00000 val_odir_score=0.5104 val_macroF1=0.3349 val_auc=0.8612 [175s]
+  epoch 003/18 train_loss=0.2858 ceas=0.00000 val_odir_score=0.4928 val_macroF1=0.3372 val_auc=0.8609 [262s]
+  epoch 004/18 train_loss=0.2763 ceas=0.00000 val_odir_score=0.5137 val_macroF1=0.3502 val_auc=0.8621 [350s]
+  epoch 005/18 train_loss=0.2682 ceas=0.00000 val_odir_score=0.5559 val_macroF1=0.4380 val_auc=0.8799 [436s]
+  epoch 006/18 train_loss=0.2573 ceas=0.00000 val_odir_score=0.5576 val_macroF1=0.4226 val_auc=0.8740 [524s]
+  epoch 007/18 train_loss=0.2472 ceas=0.00000 val_odir_score=0.5887 val_macroF1=0.4746 val_auc=0.8766 [610s]
+  epoch 008/18 train_loss=0.2347 ceas=0.00000 val_odir_score=0.5981 val_macroF1=0.4918 val_auc=0.8801 [697s]
+  epoch 009/18 train_loss=0.2217 ceas=0.00000 val_odir_score=0.6007 val_macroF1=0.4911 val_auc=0.8805 [784s]
+  epoch 010/18 train_loss=0.2060 ceas=0.00000 val_odir_score=0.5937 val_macroF1=0.4887 val_auc=0.8745 [870s]
+  epoch 011/18 train_loss=0.1886 ceas=0.00000 val_odir_score=0.6232 val_macroF1=0.4873 val_auc=0.8811 [957s]
+  epoch 012/18 train_loss=0.1676 ceas=0.00000 val_odir_score=0.6225 val_macroF1=0.5465 val_auc=0.8820 [1046s]
+  epoch 013/18 train_loss=0.1490 ceas=0.00000 val_odir_score=0.6234 val_macroF1=0.5348 val_auc=0.8826 [1139s]
+  epoch 014/18 train_loss=0.1288 ceas=0.00000 val_odir_score=0.6338 val_macroF1=0.5592 val_auc=0.8757 [1230s]
+  epoch 015/18 train_loss=0.1155 ceas=0.00000 val_odir_score=0.6376 val_macroF1=0.5523 val_auc=0.8769 [1324s]
+  epoch 016/18 train_loss=0.1030 ceas=0.00000 val_odir_score=0.6270 val_macroF1=0.5369 val_auc=0.8713 [1430s]
+  epoch 017/18 train_loss=0.0977 ceas=0.00000 val_odir_score=0.6298 val_macroF1=0.5510 val_auc=0.8722 [1516s]
+  epoch 018/18 train_loss=0.0906 ceas=0.00000 val_odir_score=0.6332 val_macroF1=0.5473 val_auc=0.8727 [1609s]
+[monocular_bce_leaky] DONE. best_epoch=15 test_odir_score=0.6151 test_macroF1(0.5)=0.5143 test_macroF1(tuned)=0.5222
+=== finished monocular_bce_leaky ===
+ALL RUNS COMPLETE

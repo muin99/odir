@@ -1,0 +1,5 @@
+[speedtest] device=mps model=monocular loss=bce ceas_lambda=0.0 split=split_patient
+  epoch 001/2 train_loss=0.3438 ceas=0.00000 val_odir_score=0.5290 val_macroF1=0.3104 val_auc=0.8726 [322s]
+  epoch 002/2 train_loss=0.2789 ceas=0.00000 val_odir_score=0.5941 val_macroF1=0.4269 val_auc=0.8928 [705s]
+/Users/onukrom/.pyenv/versions/3.10.13/lib/python3.10/multiprocessing/resource_tracker.py:224: UserWarning: resource_tracker: There appear to be 26 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

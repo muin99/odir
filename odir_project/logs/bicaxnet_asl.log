@@ -1,0 +1,20 @@
+[bicaxnet_asl] device=mps model=bicaxnet loss=asl ceas_lambda=0.0 split=split_patient
+  epoch 001/18 train_loss=0.1048 ceas=0.00000 val_odir_score=0.5615 val_macroF1=0.4227 val_auc=0.8535 [155s]
+  epoch 002/18 train_loss=0.0980 ceas=0.00000 val_odir_score=0.5962 val_macroF1=0.4726 val_auc=0.8740 [303s]
+  epoch 003/18 train_loss=0.0957 ceas=0.00000 val_odir_score=0.5790 val_macroF1=0.4748 val_auc=0.8799 [441s]
+  epoch 004/18 train_loss=0.0922 ceas=0.00000 val_odir_score=0.6051 val_macroF1=0.4698 val_auc=0.8881 [580s]
+  epoch 005/18 train_loss=0.0894 ceas=0.00000 val_odir_score=0.6253 val_macroF1=0.5110 val_auc=0.8987 [727s]
+  epoch 006/18 train_loss=0.0870 ceas=0.00000 val_odir_score=0.6328 val_macroF1=0.5318 val_auc=0.8995 [866s]
+  epoch 007/18 train_loss=0.0829 ceas=0.00000 val_odir_score=0.6239 val_macroF1=0.5324 val_auc=0.9028 [1005s]
+  epoch 008/18 train_loss=0.0789 ceas=0.00000 val_odir_score=0.6552 val_macroF1=0.5401 val_auc=0.9023 [1154s]
+  epoch 009/18 train_loss=0.0766 ceas=0.00000 val_odir_score=0.6260 val_macroF1=0.5148 val_auc=0.8882 [1295s]
+  epoch 010/18 train_loss=0.0708 ceas=0.00000 val_odir_score=0.6421 val_macroF1=0.5691 val_auc=0.8941 [1433s]
+  epoch 011/18 train_loss=0.0656 ceas=0.00000 val_odir_score=0.6388 val_macroF1=0.5172 val_auc=0.8960 [1570s]
+  epoch 012/18 train_loss=0.0614 ceas=0.00000 val_odir_score=0.6629 val_macroF1=0.5488 val_auc=0.8978 [1718s]
+  epoch 013/18 train_loss=0.0555 ceas=0.00000 val_odir_score=0.6613 val_macroF1=0.5599 val_auc=0.9028 [1862s]
+  epoch 014/18 train_loss=0.0477 ceas=0.00000 val_odir_score=0.6397 val_macroF1=0.5482 val_auc=0.8947 [2012s]
+  epoch 015/18 train_loss=0.0420 ceas=0.00000 val_odir_score=0.6541 val_macroF1=0.5775 val_auc=0.8962 [2170s]
+  epoch 016/18 train_loss=0.0388 ceas=0.00000 val_odir_score=0.6515 val_macroF1=0.5592 val_auc=0.8923 [2326s]
+  epoch 017/18 train_loss=0.0355 ceas=0.00000 val_odir_score=0.6466 val_macroF1=0.5475 val_auc=0.8929 [2479s]
+  early stopping at epoch 17 (best=12)
+[bicaxnet_asl] DONE. best_epoch=12 test_odir_score=0.6301 test_macroF1(0.5)=0.5302 test_macroF1(tuned)=0.5611

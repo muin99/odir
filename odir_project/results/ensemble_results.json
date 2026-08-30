@@ -1,0 +1,128 @@
+{
+  "all_candidates": [
+    {
+      "subset": [
+        "bicaxnet_bce",
+        "bicaxnet_focal",
+        "bicaxnet_cbfocal",
+        "bicaxnet_asl",
+        "bicaxnet_asl_ceas"
+      ],
+      "val_odir_score": 0.677362448358099,
+      "test_odir_score": 0.6558488778988575,
+      "test_auc": 0.9003105720024869,
+      "test_f1_at_0.5": 0.5679642629227823,
+      "test_kappa": 0.49927179877130323,
+      "test_macro_f1_tuned": 0.5870282210963964,
+      "test_micro_f1_tuned": 0.6002109704641351,
+      "name": "5x BiCA-XNet (all losses)"
+    },
+    {
+      "subset": [
+        "bicaxnet_bce",
+        "bicaxnet_focal",
+        "bicaxnet_cbfocal",
+        "bicaxnet_asl",
+        "bicaxnet_asl_ceas",
+        "bilateral_concat_bce"
+      ],
+      "val_odir_score": 0.6860078570036535,
+      "test_odir_score": 0.6491464490668001,
+      "test_auc": 0.903106915682242,
+      "test_f1_at_0.5": 0.5565669700910273,
+      "test_kappa": 0.48776546142713073,
+      "test_macro_f1_tuned": 0.5852898567903194,
+      "test_micro_f1_tuned": 0.5957446808510638,
+      "name": "5x BiCA-XNet + BilateralConcat"
+    },
+    {
+      "subset": [
+        "bicaxnet_bce",
+        "bicaxnet_asl_ceas"
+      ],
+      "val_odir_score": 0.6855439542267008,
+      "test_odir_score": 0.6570460174467242,
+      "test_auc": 0.8928075728952443,
+      "test_f1_at_0.5": 0.5761511216056671,
+      "test_kappa": 0.5021793578392613,
+      "test_macro_f1_tuned": 0.5843830621211197,
+      "test_micro_f1_tuned": 0.5880626223091977,
+      "name": "BCE + ASL+CEAS only"
+    },
+    {
+      "subset": [
+        "bicaxnet_bce",
+        "bicaxnet_cbfocal"
+      ],
+      "val_odir_score": 0.6508263924658212,
+      "test_odir_score": 0.6307845523166753,
+      "test_auc": 0.8964411258309818,
+      "test_f1_at_0.5": 0.5315934065934066,
+      "test_kappa": 0.4643191245256376,
+      "test_macro_f1_tuned": 0.599756339530438,
+      "test_micro_f1_tuned": 0.5876341338783853,
+      "name": "BCE + CB-Focal (kappa + macroF1 specialists)"
+    },
+    {
+      "subset": [
+        "bicaxnet_bce",
+        "bicaxnet_asl",
+        "bicaxnet_cbfocal"
+      ],
+      "val_odir_score": 0.6672765972588593,
+      "test_odir_score": 0.6432880218076843,
+      "test_auc": 0.8981001004352193,
+      "test_f1_at_0.5": 0.5508749189889826,
+      "test_kappa": 0.4808890459988512,
+      "test_macro_f1_tuned": 0.582066569418427,
+      "test_micro_f1_tuned": 0.595831215048297,
+      "name": "BCE + ASL + CB-Focal"
+    },
+    {
+      "subset": [
+        "bicaxnet_bce",
+        "bicaxnet_focal",
+        "bicaxnet_cbfocal",
+        "bicaxnet_asl",
+        "bicaxnet_asl_ceas",
+        "bilateral_concat_bce"
+      ],
+      "val_odir_score": 0.6860078570036535,
+      "test_odir_score": 0.6491464490668001,
+      "test_auc": 0.903106915682242,
+      "test_f1_at_0.5": 0.5565669700910273,
+      "test_kappa": 0.48776546142713073,
+      "test_macro_f1_tuned": 0.5852898567903194,
+      "test_micro_f1_tuned": 0.5957446808510638,
+      "name": "All 6, equal weight"
+    }
+  ],
+  "selected": {
+    "subset": [
+      "bicaxnet_bce",
+      "bicaxnet_focal",
+      "bicaxnet_cbfocal",
+      "bicaxnet_asl",
+      "bicaxnet_asl_ceas",
+      "bilateral_concat_bce"
+    ],
+    "val_odir_score": 0.6860078570036535,
+    "test_odir_score": 0.6491464490668001,
+    "test_auc": 0.903106915682242,
+    "test_f1_at_0.5": 0.5565669700910273,
+    "test_kappa": 0.48776546142713073,
+    "test_macro_f1_tuned": 0.5852898567903194,
+    "test_micro_f1_tuned": 0.5957446808510638,
+    "thresholds": [
+      0.35,
+      0.3,
+      0.44999999999999996,
+      0.49999999999999994,
+      0.35,
+      0.35,
+      0.44999999999999996,
+      0.35
+    ],
+    "name": "5x BiCA-XNet + BilateralConcat"
+  }
+}

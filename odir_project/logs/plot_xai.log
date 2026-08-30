@@ -1,0 +1,35 @@
+fig13 done
+Traceback (most recent call last):
+  File "/Users/onukrom/Downloads/naeemML/odir_project/src/plot_xai.py", line 245, in <module>
+    fig14_faithfulness()
+  File "/Users/onukrom/Downloads/naeemML/odir_project/src/plot_xai.py", line 138, in fig14_faithfulness
+    d = deletion_insertion_auc(bica, xl, cam_up, class_idx, is_bilateral=True, x_other=xr, mode="delete")
+  File "/Users/onukrom/Downloads/naeemML/odir_project/src/xai.py", line 150, in deletion_insertion_auc
+    p = _predict_prob(model, canvas, class_idx, is_bilateral, x_other)
+  File "/Users/onukrom/.pyenv/versions/3.10.13/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "/Users/onukrom/Downloads/naeemML/odir_project/src/xai.py", line 118, in _predict_prob
+    logits = model(x, x_other)
+  File "/Users/onukrom/.pyenv/versions/3.10.13/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/Users/onukrom/.pyenv/versions/3.10.13/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Users/onukrom/Downloads/naeemML/odir_project/src/models.py", line 154, in forward
+    fl = self.backbone(xl)  # [B, C, 7, 7]
+  File "/Users/onukrom/.pyenv/versions/3.10.13/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/Users/onukrom/.pyenv/versions/3.10.13/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Users/onukrom/.pyenv/versions/3.10.13/lib/python3.10/site-packages/torch/nn/modules/container.py", line 240, in forward
+    input = module(input)
+  File "/Users/onukrom/.pyenv/versions/3.10.13/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/Users/onukrom/.pyenv/versions/3.10.13/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1857, in _call_impl
+    return inner()
+  File "/Users/onukrom/.pyenv/versions/3.10.13/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1818, in inner
+    hook_result = hook(self, args, result)
+  File "/Users/onukrom/Downloads/naeemML/odir_project/src/xai.py", line 60, in _forward_hook
+    out.register_hook(lambda g, i=idx: self._store_grad(i, g))
+  File "/Users/onukrom/.pyenv/versions/3.10.13/lib/python3.10/site-packages/torch/_tensor.py", line 688, in register_hook
+    raise RuntimeError(
+RuntimeError: cannot register a hook on a tensor that doesn't require gradient
